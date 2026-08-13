@@ -1,0 +1,8 @@
+# 个人 agent preset 清单（版本管理副本）。
+# 实际生效的是 ~/.dsh/.agent-presets/<id>/agent.cordis.yml，这里用于跟踪你启用了哪些插件。
+#
+# 每新增一个插件包，在这里加一行：
+#   - id: <name>
+#     name: '@yuanwentao/dsh-<name>'
+#
+# 注意：发布服务（provide）的行必须套 isolate realm；纯注册工具/消费 host 服务的行可裸放。
